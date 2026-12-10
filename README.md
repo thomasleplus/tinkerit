@@ -1,5 +1,7 @@
 # Tinker.it!
 
+[![YAMLLint](https://github.com/thomasleplus/tinkerit/actions/workflows/yamllint.yml/badge.svg?branch=main)](https://github.com/thomasleplus/tinkerit/actions?query=workflow:"YAMLLint"+branch:main)
+
 This code was automatically exported from https://code.google.com/archive/p/tinkerit/.
 
 I am NOT the author. I only copied this code here for future references (and safekeeping) since Google Code seams to be on its way out.
